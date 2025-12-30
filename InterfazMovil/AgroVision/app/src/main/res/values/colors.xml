@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta de colores inspirada en hojas de papa -->
+    <color name="primary">#558B2F</color>
+    <color name="primary_dark">#33691E</color>
+    <color name="accent">#FFC107</color>
+    <color name="background">#F1F8E9</color>
+    <color name="card_background">#DCEDC8</color>
+    
+    <!-- Colores de texto con alto contraste -->
+    <color name="text_primary">#FF000000</color> <!-- Negro para máxima legibilidad -->
+    <color name="text_secondary">#5F5F5F</color> <!-- Gris oscuro para texto secundario -->
+
+    <color name="button_background">#FFFFFF</color>
+    <color name="button_background_pressed">#E0E0E0</color>
+</resources>
